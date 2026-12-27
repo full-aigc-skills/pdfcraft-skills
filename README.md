@@ -1,10 +1,14 @@
 # PrintCraft skills
 
+## v0.1.0-dev.8
+
+PDF tasks can match specialized entries. Setup and CLI prompts now reference the current skill names.
+
 ## v0.1.0-dev.7
 
 The skills include Chinese task examples, input checks, recovery steps and review criteria. Verify installation, tool availability and the requested output separately. The CLI and MCP runtime versions are unchanged.
 
-Prerelease **0.1.0-dev.7**, pinned printcraft-cli 0.2.1 for macOS arm64 / Python 3.11+.
+Prerelease **0.1.0-dev.8**, pinned printcraft-cli 0.2.1 for macOS arm64 / Python 3.11+.
 Six independently installable skills provide runtime diagnostics, PDF inspection/page edits, single-session plans, uncertain-outcome reconciliation and digest-bound artifact verification.
 
 Execution and verification use independent versioned protocols. A zero exit is not delivery acceptance. Native sample evidence is separate from host/model, OCR, cross-plugin and release gates. Explicit optional Tesseract Chinese OCR is validated on macOS arm64; pinned native OCR remains English-only. Five native platforms have separate direct-runtime evidence; the skill installer supports macOS arm64. Mobile-device delivery remains unverified. See project-status.json for the current publication receipt.

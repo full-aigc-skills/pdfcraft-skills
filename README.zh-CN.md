@@ -1,10 +1,14 @@
 # PrintCraft 独立技能
 
+## v0.1.0-dev.8
+
+PDF 专业入口可按任务匹配。环境检查和命令查询的默认提示已改用当前技能名。
+
 ## v0.1.0-dev.7
 
 技能补充中文任务、输入检查、失败恢复、脱敏交接和可复核的示例。独立技能的安装、工具可用性与实际任务交付分别核实。
 
-预发布 **0.1.0-dev.7**，固定 `printcraft-cli 0.2.1`，Python 3.11+ / macOS arm64。六项技能可单独复制安装；默认自然语言入口 `pdfcraft-use`，专业入口显式调用。GitHub 发行身份与发布回执见 project-status.json；该版本用于受控测试。
+预发布 **0.1.0-dev.8**，固定 `printcraft-cli 0.2.1`，Python 3.11+ / macOS arm64。六项技能可单独复制安装；默认自然语言入口 `pdfcraft-use`，专业入口也可按任务匹配。GitHub 发行身份与发布回执见 project-status.json；该版本用于受控测试。
 
 | 技能 | 职责 |
 |---|---|

@@ -3,4 +3,4 @@ interface:
   short_description: "Edit PDF pages with order and geometry checks"
   default_prompt: "Use $pdfcraft-cli-pages to handle the requested PDF task and verify its artifacts."
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true

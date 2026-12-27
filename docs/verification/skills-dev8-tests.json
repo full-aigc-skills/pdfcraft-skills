@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0-dev.8",
+  "date": "2026-12-27",
+  "scope": "离线验证 PDF 入口隐式调用策略、默认提示与执行契约。",
+  "tests": {
+    "status": "PASS",
+    "count": 75,
+    "passed": 75,
+    "skipped": 0
+  },
+  "commands": [
+    "python3 -IB scripts/validate_package.py",
+    "python3 -IB scripts/sync_skill_resources.py --check",
+    "python3 -IB -m unittest discover -s tests -v"
+  ]
+}
