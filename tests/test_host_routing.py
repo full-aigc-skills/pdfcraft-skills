@@ -17,3 +17,11 @@ class HostRoutingTest(unittest.TestCase):
                 self.assertEqual(policy, ["true"])
                 for prompt in re.findall(r"^  default_prompt: (.+)$", metadata, re.M):
                     self.assertEqual(re.findall(r"\$([\w-]+)", prompt), [name])
+
+    def test_native_pdf_command_description_covers_market_name(self):
+        skill = Path(__file__).resolve().parents[1] / "skills/pdfcraft-cli/SKILL.md"
+        frontmatter = skill.read_text(encoding="utf-8").split("---", 2)[1]
+        description = re.search(r"^description: (.+)$", frontmatter, re.M)[1]
+        for term in ("PdfCraft", "PrintCraft", "命令行", "书签", "参数"):
+            with self.subTest(term=term):
+                self.assertIn(term, description)

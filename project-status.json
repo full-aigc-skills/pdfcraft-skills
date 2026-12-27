@@ -1,6 +1,6 @@
 {
   "domain": "pdfcraft",
-  "version": "0.1.0-dev.8",
+  "version": "0.1.0-dev.9",
   "status": "DEVELOPMENT_PRERELEASE",
   "repositoryUrl": "https://github.com/full-aigc-skills/pdfcraft-skills",
   "offlineTests": "PASS",
