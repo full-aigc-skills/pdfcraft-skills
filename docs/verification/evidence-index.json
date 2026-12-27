@@ -1,9 +1,67 @@
 {
   "protocol": "printcraft.evidence/1",
-  "version": "0.1.0-dev.8",
-  "date": "2026-12-27",
+  "version": "0.1.0-dev.9",
+  "date": "2026-12-28",
+  "layers": {
+    "localTests": {
+      "status": "PASS",
+      "count": 76,
+      "passed": 76,
+      "skipped": 0
+    },
+    "independentCheckout": {
+      "status": "NOT_RUN"
+    },
+    "nativeRuntime": {
+      "status": "NOT_RUN"
+    },
+    "host": {
+      "status": "NOT_RUN"
+    },
+    "model": {
+      "status": "NOT_RUN"
+    },
+    "visual": {
+      "status": "NOT_RUN"
+    },
+    "otherPlatforms": {
+      "status": "NOT_RUN"
+    },
+    "chineseOCR": {
+      "status": "NOT_RUN"
+    },
+    "crossPluginRealProducer": {
+      "status": "NOT_RUN"
+    },
+    "publication": {
+      "status": "NOT_RUN"
+    },
+    "ci": {
+      "status": "NOT_RUN"
+    },
+    "sameMachinePortableDelivery": {
+      "status": "NOT_RUN"
+    },
+    "mobileDevice": {
+      "status": "NOT_RUN"
+    },
+    "crossMachine": {
+      "status": "NOT_RUN"
+    },
+    "nativePlatforms": {
+      "status": "NOT_RUN"
+    },
+    "externalChineseOcr": {
+      "status": "NOT_RUN"
+    }
+  },
+  "openTasks": [
+    "7.4",
+    "7.5"
+  ],
+  "specificationState": "ACTIVE_NOT_SYNCED_NOT_ARCHIVED",
   "sourceSha256": {
-    "skills/pdfcraft-cli/SKILL.md": "7a8afafd0b11b1db043b5ff117e7d6a3537faff251cf47188a8ab52fb210217e",
+    "skills/pdfcraft-cli/SKILL.md": "f1b396acd1cd41712ddc462403b150535525e3aa77d1ea1611a86be25155fa62",
     "skills/pdfcraft-cli/agents/openai.yaml": "f6114e6317dd09683d8444b82db817b9b303c74eae4ea5dff97713904d17cb5b",
     "skills/pdfcraft-cli/examples/correction.json": "78f6b155ff8b5866b2aa2c0add074dd8b05127a9da86cac06b460f44160e810e",
     "skills/pdfcraft-cli/examples/diagnosis.json": "6dfe460f3523b6a40ff8fab55a180cc16f56a3f0ffbfe2f0dfc2f7a280bbfa07",
@@ -321,7 +379,7 @@
     "tests/test_external_ocr.py": "447de20adc021d2f88d5c5e7672823f210ae7b2583c65f18a9345db62405754b",
     "tests/test_gateway_receipts.py": "2493db0162469ff931377cd903a2a96fa77c836f2744137fd3957d4bf9954bab",
     "tests/test_handoff_entry.py": "02b3e963e0640bb301f69998c0ff42c4fe4d9637834937d08610f372ecdb8423",
-    "tests/test_host_routing.py": "ce8d35d5c86d38787975fe1c2f8583a0cf533fd41d34e808d078a0dd567ad38e",
+    "tests/test_host_routing.py": "231bd4652953d9ae971d167028580344d7bc0fad5d956080aca8c42880d857cc",
     "tests/test_native_schema_contract.py": "b3b1adda2d475525b112c366de5dd2b3e6daa4b22bc7687f03c313423241b878",
     "tests/test_package.py": "27530afa98194f220c92cb8d4dcda8e75ddc21b7c145c70f7f941fcdf7202333",
     "tests/test_pdf_verification.py": "500df01cf7f39b1eb7eff44e16eee0d094081bd26f915b66b485d16b15fb9a53",
@@ -331,70 +389,11 @@
     "tests/test_scenario_candidates.py": "57ff6412aadae6b243c0d01c26abf89017e2ffd7793dd69ea52e6968e2125056",
     "tests/test_schema_preflight.py": "6a9a4af818065cbe10f397e9a7b4a6c68af65107c54c97bf119a046ad65cda6b",
     "tests/test_snapshot_sync.py": "b2313fa5f55dc8fd221bfae6d1632ee63481deb2397105e4154ccd1170c48aee",
-    "skill-suite.json": "eb40d1024fc533be925d65eda994878b3a7b02d41ddbf52f9f316b6f94b2f3b6",
+    "skill-suite.json": "44bb15fc4e99df236e0569c09d63b9c7e76f73d8ae77cab9db3ca64c71d9db73",
     "docs/tool-coverage.json": "f9df799c8baf1721fbd610ef24ae483aae44161a37726c723f6977f7f4284f9d"
   },
   "evidenceSha256": {
-    "docs/verification/skills-dev8-tests.json": "05fed5f36798ae1b7731a82348d602df60c7aaf90ba92701ca467a7824d78f03",
-    "docs/verification/evidence-dev7.json": "2c37ed347aafca71c967b08c6ea2726dbc64c927772bcf8a8f4c1cb697499f62"
+    "docs/verification/evidence-0.1.0-dev.8.json": "063da0552a7f069096483dfd116188cbe6f840aabc7b60b20e069254739ca34e"
   },
-  "layers": {
-    "localTests": {
-      "status": "PASS",
-      "count": 75,
-      "passed": 75,
-      "skipped": 0
-    },
-    "independentCheckout": {
-      "status": "NOT_RUN"
-    },
-    "nativeRuntime": {
-      "status": "NOT_RUN"
-    },
-    "host": {
-      "status": "NOT_RUN"
-    },
-    "model": {
-      "status": "NOT_RUN"
-    },
-    "visual": {
-      "status": "NOT_RUN"
-    },
-    "otherPlatforms": {
-      "status": "NOT_RUN"
-    },
-    "chineseOCR": {
-      "status": "NOT_RUN"
-    },
-    "crossPluginRealProducer": {
-      "status": "NOT_RUN"
-    },
-    "publication": {
-      "status": "NOT_RUN"
-    },
-    "ci": {
-      "status": "NOT_RUN"
-    },
-    "sameMachinePortableDelivery": {
-      "status": "NOT_RUN"
-    },
-    "mobileDevice": {
-      "status": "NOT_RUN"
-    },
-    "crossMachine": {
-      "status": "NOT_RUN"
-    },
-    "nativePlatforms": {
-      "status": "NOT_RUN"
-    },
-    "externalChineseOcr": {
-      "status": "NOT_RUN"
-    }
-  },
-  "historicalIndex": "docs/verification/evidence-dev7.json",
-  "openTasks": [
-    "7.4",
-    "7.5"
-  ],
-  "specificationState": "ACTIVE_NOT_SYNCED_NOT_ARCHIVED"
+  "historicalIndex": "docs/verification/evidence-0.1.0-dev.8.json"
 }
