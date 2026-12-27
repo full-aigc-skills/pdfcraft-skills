@@ -1,5 +1,9 @@
 # PrintCraft skills
 
+## v0.1.0-dev.10
+
+Live command discovery and plan checks require an existing verified PrintCraft runtime. They report a missing runtime without installing files. Explicit bootstrap and offline catalogs remain available.
+
 ## v0.1.0-dev.9
 
 The PDF command discovery skill recognizes both PdfCraft and PrintCraft. Its description covers terminal queries for PDF bookmarks and command parameters.

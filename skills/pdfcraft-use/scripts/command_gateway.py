@@ -298,7 +298,21 @@ def main(domain,script_dir):
         if args.catalog:raw=strict_json(args.catalog.read_text())
         else:
             discovery=['tools'] if domain in ('printcraft','pdfcraft') else ['commands']+(['--json'] if domain=='lightcraft' else [])
-            observed=subprocess.run(prefix+['--',*discovery],capture_output=True,text=True,timeout=900)
+            if domain in ('printcraft', 'pdfcraft') and args.action in ('list', 'describe', 'check'):
+                bootstrap_spec = importlib.util.spec_from_file_location('craft_bootstrap', script_dir / 'bootstrap.py')
+                bootstrap = importlib.util.module_from_spec(bootstrap_spec)
+                bootstrap_spec.loader.exec_module(bootstrap)
+                lock = strict_json((script_dir / 'runtime.lock.json').read_text())
+                runtime_home = args.runtime_home or os.environ.get(
+                    'CRAFT_RUNTIME_HOME', str(Path.home() / '.local/share/craft-runtimes'),
+                )
+                installed = bootstrap.diagnose(lock, runtime_home)
+                if not installed['installed']:
+                    raise ValueError('native_runtime_unavailable: ' + installed['status'])
+                native_args = [installed['executable'], *discovery]
+            else:
+                native_args = prefix + ['--', *discovery]
+            observed=subprocess.run(native_args,capture_output=True,text=True,timeout=900)
             if observed.returncode:raise ValueError('native_catalog_failed: '+observed.stdout.strip()+observed.stderr.strip())
             raw=strict_json(observed.stdout)
         rows=normalize(domain,raw)

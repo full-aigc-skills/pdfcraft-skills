@@ -1,6 +1,6 @@
 {
   "domain": "pdfcraft",
-  "version": "0.1.0-dev.9",
+  "version": "0.1.0-dev.10",
   "nativeVersion": "0.2.1",
   "skills": [
     "pdfcraft-cli",
@@ -12,5 +12,5 @@
   ],
   "sourceStatus": "published-release",
   "repository": "https://github.com/full-aigc-skills/pdfcraft-skills",
-  "releaseTag": "v0.1.0-dev.9"
+  "releaseTag": "v0.1.0-dev.10"
 }
