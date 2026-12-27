@@ -84,7 +84,7 @@ def accept_review(receipt,review):
 
 def validate_handoff(data,allowed_producers=('artcraft',),producer_versions=None):
     if not isinstance(data,dict) or set(data)!={'protocol','producer','producerVersion','files'}:raise ValueError('handoff_fields_invalid')
-    if data.get('protocol')!='artcraft.printcraft-handoff/1' or data.get('producer') not in allowed_producers:raise ValueError('incompatible_producer_or_handoff')
+    if data.get('protocol') not in ('artcraft.pdfcraft-handoff/1','artcraft.printcraft-handoff/1') or data.get('producer') not in allowed_producers:raise ValueError('incompatible_producer_or_handoff')
     if not isinstance(data.get('producerVersion'),str) or not re.fullmatch(r'\d+\.\d+\.\d+(?:-[A-Za-z0-9.-]+)?',data['producerVersion']) or not isinstance(data.get('files'),list) or not data['files']:raise ValueError('producer_version_and_files_required')
     supported=producer_versions if producer_versions is not None else {'artcraft':{'1.0.0'}}
     if data['producerVersion'] not in supported.get(data['producer'],set()):raise ValueError('incompatible_producer_version')

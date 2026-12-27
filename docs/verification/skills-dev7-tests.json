@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0-dev.7",
+  "date": "2026-12-27",
+  "scope": "源码离线回归，保留旧版交接协议并验证 PdfCraft 协议。",
+  "tests": {
+    "status": "PASS",
+    "count": 74,
+    "passed": 74,
+    "skipped": 0
+  },
+  "commands": [
+    "python3 -IB scripts/validate_package.py",
+    "python3 -IB scripts/sync_skill_resources.py --check",
+    "python3 -IB -m unittest discover -s tests -v"
+  ]
+}

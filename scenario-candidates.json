@@ -4,55 +4,55 @@
   "skills": [
     {
       "name": "pdfcraft-editor",
-      "sha256": "dc73726eb712ff7927b6008daddaca59cb7ba14b03e90d3ebfd63932efd8dd49"
+      "sha256": "b392e6e3cef7c9d85617a9cf90d6eef44eaeb61dc6b74c4a8d0c969640b66213"
     },
     {
       "name": "pdfcraft-organize-pdf",
-      "sha256": "4749b6d8873825d71117ebb2582f9809d5245b5c5fa834238e1d6b6636b653a6"
+      "sha256": "13aa21bd02fc778cd502b8a65eb68acef57e04d8e7e9cc5a55ee3ebd0247a77a"
     },
     {
       "name": "pdfcraft-ocr-scans",
-      "sha256": "c03ed979a202f461f99015e353c380702fd52ae42826f95235bf5184ee899218"
+      "sha256": "903cb8a8b870bb64927c64e5b0ed3fc55349f2f5da766f32dd6d1d3242ab8466"
     },
     {
       "name": "pdfcraft-redact-pdf",
-      "sha256": "e1c558eef558258ccd599e6793b2591e48dab2158c441accb1cca8dea3f2398e"
+      "sha256": "96ea2169367d77a4f65c076744f90ffb1f90771497bf56c2db3150d29027ea04"
     },
     {
       "name": "pdfcraft-compress-pdf",
-      "sha256": "49467dbb52bacb165dd976408e44af0644bde16157163144c12e7ce26e91ff5d"
+      "sha256": "f6fdf0b1b49deeefc8344592b39e7604c4024f1123254fed932ff7fc6ea4fa3d"
     },
     {
       "name": "pdfcraft-fill-pdf-forms",
-      "sha256": "1c9e2e9baa6b13a3ab11931ccc69a2f241ff50de229a0f8076a5e509e28dc787"
+      "sha256": "fa805d1e0457d887af1b71d3048b21a3b2700aae302bf730d72e91ee58e51a4f"
     },
     {
       "name": "pdfcraft-pdf-preflight",
-      "sha256": "08dbdefe96f323781a373eccdff6d67ac445457b6334bba33c23c28c4925827d"
+      "sha256": "dc6b5dfeee472094df02d08748b34395aa417cc9ec9a31e7812d26ef10f5f8e4"
     },
     {
       "name": "pdfcraft-report-bookmarks",
-      "sha256": "86a0e60c0e958df515391156bb99d39a3e1ead9af757c37c54b6b4cc93e261a6"
+      "sha256": "e7854e12585fa861bae36abf6594426a21a955db22eed65ab86601dd74f238f7"
     },
     {
       "name": "pdfcraft-review-watermark",
-      "sha256": "bda964e872a4880e1c3e86b598c9679bf227e0ca32b4445bff59899485b1b1db"
+      "sha256": "307adee58b48b557b1ace7833ffff53988dfc0d174df5893e39889de9ef83174"
     },
     {
       "name": "pdfcraft-invoice-split",
-      "sha256": "c0fee5ebe4646bfd3f71ada8634ff1ee4bd77835ee17fa1b7af81403398ccba5"
+      "sha256": "6274add3741c467c126de5b3e3b79ef6c1ce68f55cc8a85aca2a66cff867e47e"
     },
     {
       "name": "pdfcraft-section-pagination",
-      "sha256": "6156ee552f997c6bc3f4ede376486851fc02a2d41d79aa3e26d557716b5f43ac"
+      "sha256": "b8c7274c89ce9fb0aeb5fa84cc9359b477205ec8e33325fa2fcedec5b06ed2e6"
     },
     {
       "name": "pdfcraft-linked-agenda",
-      "sha256": "7f5e52389cf7289a22d84c16c158a105739c24b641c08fb8cc4ed6600e89859b"
+      "sha256": "24fe340dde7ea8e70c350eabfabb596b6f5a324c52e63bc23cd05abfc261a403"
     },
     {
       "name": "pdfcraft-revision-compare",
-      "sha256": "4a49e39703be4a8b7aa48939d2728ff11b8a4a02e220f457c0ea5746b2728786"
+      "sha256": "88825a97a8e3a29688ed58177f90447cfaa65c93f988c6bf4e2db8db4fa5aea3"
     }
   ]
 }

@@ -39,6 +39,12 @@ class HandoffAndReview(unittest.TestCase):
             p=Path(t)/'a.pdf';p.write_bytes(b'%PDF-1.4\n%%EOF')
             data={'protocol':'artcraft.printcraft-handoff/1','producer':'artcraft','producerVersion':'1.0.0','files':[{'path':str(p),'sha256':v.sha(p)}]}
             self.assertEqual(v.validate_handoff(data)['status'],'HANDOFF_INTEGRITY_PASS')
+            current=dict(data,protocol='artcraft.pdfcraft-handoff/1')
+            self.assertEqual(v.validate_handoff(current)['status'],'HANDOFF_INTEGRITY_PASS')
+            with self.assertRaises(ValueError):
+                v.validate_handoff(dict(current,protocol='artcraft.pdfcraft-handoff/2'))
+            with self.assertRaisesRegex(ValueError,'hash_mismatch'):
+                v.validate_handoff(dict(current,files=[dict(data['files'][0],sha256='0'*64)]))
             for field,value in [('protocol','future/99'),('producer','unrelated'),('producerVersion',None),('producerVersion','99.0.0')]:
                 with self.assertRaises(ValueError):v.validate_handoff(dict(data,**{field:value}))
             data['files'][0]['sha256']='0'*64

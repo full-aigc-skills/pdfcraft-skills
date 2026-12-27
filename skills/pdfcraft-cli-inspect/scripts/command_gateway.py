@@ -256,7 +256,7 @@ def main(domain,script_dir):
             spec=importlib.util.spec_from_file_location('craft_verification',script_dir/'verification.py')
             verification=importlib.util.module_from_spec(spec);spec.loader.exec_module(verification)
             result=verification.validate_handoff(data,producer_versions={'artcraft':{args.producer_version}})
-            result.update(protocol='artcraft.printcraft-handoff/1',producer='artcraft',producerVersion=args.producer_version,requestSha256=file_sha(path),files=data['files'],automaticExecution=False)
+            result.update(protocol=data['protocol'],producer='artcraft',producerVersion=args.producer_version,requestSha256=file_sha(path),files=data['files'],automaticExecution=False)
             print(json.dumps(result,ensure_ascii=False,indent=2));return 0
         if args.action in ('status','reconcile'):
             if not args.argument:raise ValueError('receipt_path_required')
